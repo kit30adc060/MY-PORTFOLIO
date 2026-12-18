@@ -1,217 +1,98 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haridha | My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
 
-body {
-    font-family: 'Georgia', serif;
-    background: #fff9f7;
-    color: #542b3b;
-    line-height: 1.7;
-}
+<body>
 
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 22px 7%;
-    background: #fffdfb;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    box-shadow: 0 2px 12px #e8cbd0;
-}
+<header>
+<h2>My Portfolio</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
 
-header h2 {
-    color: #a64d68;
-}
+<section id="home" class="hero">
+<div>
+<p>WELCOME TO MY PORTFOLIO</p>
+<h1>Hello, I'm <span>Haridha Krishnan</span></h1>
+<h2>AI & Data Science Student</h2>
+<p>Learning, Building and Exploring the world of Artificial Intelligence and Data Science.</p>
+<a href="#about" class="btn">Explore My Profile →</a>
+</div>
+</section>
 
-nav a {
-    text-decoration: none;
-    color: #542b3b;
-    margin-left: 18px;
-    font-size: 14px;
-}
+<section id="about">
+<h2>About Me</h2>
+<div class="about-box">
+<img src="photo.jpg" alt="Haridha's Profile Photo">
+<div>
+<h3>Hello! I'm Haridha</h3>
+<p>I'm a first-year B.Tech student in Artificial Intelligence and Data Science. I enjoy learning new technologies, solving problems and building useful projects.</p>
+</div>
+</div>
+</section>
 
-nav a:hover {
-    color: #c16d87;
-}
+<section id="education">
+<h2>Education</h2>
+<div class="card">
+<h3>B.Tech - Artificial Intelligence & Data Science</h3>
+<p>First Year</p>
+<p>Currently pursuing my undergraduate degree.</p>
+</div>
+</section>
 
-section {
-    padding: 65px 8%;
-}
+<section id="skills">
+<h2>My Skills</h2>
+<div class="skills-grid">
+<div class="card">Python</div>
+<div class="card">C++</div>
+<div class="card">SQL</div>
+<div class="card">Data Analysis</div>
+<div class="card">AI / ML</div>
+</div>
+</section>
 
-.hero {
-    min-height: 440px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background: linear-gradient(120deg, #fff1f1, #f8dfe4);
-    border-radius: 25px;
-    margin: 25px;
-}
+<section id="projects">
+<h2>My Projects</h2>
+<div class="projects-grid">
+<div class="card">
+<h3>Image Processing</h3>
+<p>Exploring image detection, grayscale conversion, blurring and image segmentation.</p>
+</div>
+<div class="card">
+<h3>My Portfolio</h3>
+<p>A personal portfolio website created using HTML and CSS.</p>
+</div>
+<div class="card">
+<h3>Future Projects</h3>
+<p>More exciting projects coming soon!</p>
+</div>
+</div>
+</section>
 
-.hero h1 {
-    font-size: 43px;
-    margin: 10px 0;
-}
+<section id="contact">
+<h2>Let's Connect</h2>
+<p>I'm always open to learning, collaborating and exploring new opportunities.</p>
+<a href="mailto:your-email@example.com" class="btn">Get in Touch ✉</a>
+<p class="social">
+<a href="https://github.com/">GitHub</a>
+<a href="https://linkedin.com/">LinkedIn</a>
+</p>
+</section>
 
-.hero h1 span {
-    color: #b45d78;
-}
+<footer>
+<p>Made with ♡ by Haridha | 2026</p>
+</footer>
 
-.hero h2 {
-    color: #b16b80;
-    font-style: italic;
-    margin-bottom: 15px;
-}
-
-.small {
-    letter-spacing: 3px;
-    color: #b16b80;
-}
-
-.hero-art {
-    font-size: 130px;
-    color: #d99aaa;
-}
-
-.btn {
-    display: inline-block;
-    margin-top: 22px;
-    padding: 11px 23px;
-    background: #ad5c75;
-    color: white;
-    text-decoration: none;
-    border-radius: 30px;
-}
-
-.btn:hover {
-    background: #75394f;
-}
-
-section > h2 {
-    font-size: 30px;
-    margin-bottom: 25px;
-    color: #783b51;
-}
-
-.about-box {
-    display: flex;
-    align-items: center;
-    gap: 35px;
-    background: #fff0ef;
-    padding: 30px;
-    border-radius: 20px;
-}
-
-.about-box img {
-    width: 175px;
-    height: 175px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 5px solid white;
-}
-
-.card {
-    background: #fff0ef;
-    padding: 25px;
-    border-radius: 18px;
-    text-align: center;
-    box-shadow: 0 4px 12px #ecd8da;
-}
-
-.card h3 {
-    margin: 10px 0;
-}
-
-.skills-grid {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 18px;
-}
-
-.skills-grid .card {
-    font-size: 25px;
-}
-
-.skills-grid h3 {
-    font-size: 16px;
-}
-
-.projects-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-#contact {
-    text-align: center;
-    background: #f9e5e7;
-    border-radius: 25px;
-    margin: 25px;
-}
-
-.social {
-    margin-top: 20px;
-}
-
-.social a {
-    color: #91465f;
-    margin: 10px;
-    text-decoration: none;
-}
-
-footer {
-    text-align: center;
-    padding: 20px;
-    color: #936779;
-}
-
-@media (max-width: 700px) {
-    header {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px;
-    }
-
-    nav a {
-        margin: 0;
-    }
-
-    .hero {
-        flex-direction: column;
-        text-align: center;
-        margin: 12px;
-        padding: 35px 20px;
-    }
-
-    .hero h1 {
-        font-size: 32px;
-    }
-
-    .hero-art {
-        font-size: 80px;
-    }
-
-    .about-box {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .skills-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .projects-grid {
-        grid-template-columns: 1fr;
-    }
-}
+</body>
+</html>
