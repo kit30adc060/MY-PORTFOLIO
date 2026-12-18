@@ -7,36 +7,35 @@
 
 body {
     font-family: 'Georgia', serif;
-    background: #fff9f7;
-    color: #542b3b;
-    line-height: 1.7;
+    background: #fff9f8;
+    color: #482b3b;
 }
 
 header {
+    background: #fff;
+    padding: 20px 6%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 22px 7%;
-    background: #fffdfb;
     position: sticky;
     top: 0;
     z-index: 10;
-    box-shadow: 0 2px 12px #e8cbd0;
+    box-shadow: 0 2px 12px #e8cbd2;
 }
 
 header h2 {
-    color: #a64d68;
+    color: #873e59;
 }
 
 nav a {
     text-decoration: none;
-    color: #542b3b;
+    color: #482b3b;
     margin-left: 18px;
     font-size: 14px;
 }
 
 nav a:hover {
-    color: #c16d87;
+    color: #c27691;
 }
 
 section {
@@ -44,136 +43,124 @@ section {
 }
 
 .hero {
-    min-height: 440px;
+    min-height: 420px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    background: linear-gradient(120deg, #fff1f1, #f8dfe4);
-    border-radius: 25px;
-    margin: 25px;
+    background: linear-gradient(120deg, #fff0f1, #f8dfe5);
+}
+
+.hero p {
+    margin: 18px 0;
+    line-height: 1.7;
 }
 
 .hero h1 {
-    font-size: 43px;
-    margin: 10px 0;
+    font-size: 42px;
+    color: #57263e;
 }
 
 .hero h1 span {
-    color: #b45d78;
+    color: #b45f7b;
 }
 
 .hero h2 {
-    color: #b16b80;
-    font-style: italic;
-    margin-bottom: 15px;
-}
-
-.small {
-    letter-spacing: 3px;
-    color: #b16b80;
-}
-
-.hero-art {
-    font-size: 130px;
-    color: #d99aaa;
+    color: #b45f7b;
+    margin-top: 12px;
 }
 
 .btn {
     display: inline-block;
-    margin-top: 22px;
-    padding: 11px 23px;
-    background: #ad5c75;
+    background: #a84f70;
     color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
     text-decoration: none;
-    border-radius: 30px;
+    margin-top: 12px;
 }
 
 .btn:hover {
-    background: #75394f;
+    background: #75364f;
 }
 
-section > h2 {
-    font-size: 30px;
+section h2 {
+    color: #74364f;
     margin-bottom: 25px;
-    color: #783b51;
+    font-size: 28px;
 }
 
 .about-box {
     display: flex;
     align-items: center;
-    gap: 35px;
-    background: #fff0ef;
-    padding: 30px;
+    gap: 30px;
+    background: #fff0f1;
+    padding: 25px;
     border-radius: 20px;
 }
 
 .about-box img {
-    width: 175px;
-    height: 175px;
+    width: 150px;
+    height: 150px;
     object-fit: cover;
     border-radius: 50%;
     border: 5px solid white;
 }
 
-.card {
-    background: #fff0ef;
-    padding: 25px;
-    border-radius: 18px;
-    text-align: center;
-    box-shadow: 0 4px 12px #ecd8da;
+.about-box p {
+    line-height: 1.8;
+    margin-top: 10px;
 }
 
-.card h3 {
+.card {
+    background: #fff0f1;
+    padding: 25px;
+    border-radius: 15px;
     margin: 10px 0;
+    box-shadow: 0 3px 12px #edd8de;
 }
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 18px;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 15px;
 }
 
 .skills-grid .card {
-    font-size: 25px;
-}
-
-.skills-grid h3 {
-    font-size: 16px;
+    text-align: center;
+    font-weight: bold;
 }
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+}
+
+.projects-grid .card p {
+    margin-top: 12px;
+    line-height: 1.6;
 }
 
 #contact {
+    background: #f8e1e7;
     text-align: center;
-    background: #f9e5e7;
-    border-radius: 25px;
-    margin: 25px;
-}
-
-.social {
-    margin-top: 20px;
 }
 
 .social a {
-    color: #91465f;
-    margin: 10px;
-    text-decoration: none;
+    color: #873e59;
+    margin: 15px;
 }
 
 footer {
     text-align: center;
     padding: 20px;
-    color: #936779;
+    background: #74364f;
+    color: white;
 }
 
-@media (max-width: 700px) {
+@media (max-width: 650px) {
     header {
         flex-direction: column;
-        gap: 12px;
+        gap: 15px;
     }
 
     nav {
@@ -187,31 +174,12 @@ footer {
         margin: 0;
     }
 
-    .hero {
-        flex-direction: column;
-        text-align: center;
-        margin: 12px;
-        padding: 35px 20px;
-    }
-
     .hero h1 {
-        font-size: 32px;
-    }
-
-    .hero-art {
-        font-size: 80px;
+        font-size: 30px;
     }
 
     .about-box {
         flex-direction: column;
         text-align: center;
-    }
-
-    .skills-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .projects-grid {
-        grid-template-columns: 1fr;
     }
 }
